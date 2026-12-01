@@ -29,7 +29,7 @@ describe("Catálogo comercial importado", () => {
       const quote = calculateQuote(vehicle, initial);
       expect(quote.publicCents - quote.discountCents).toBe(quote.unitCents);
       expect(quote.unitCents).toBeGreaterThan(0);
-      if (vehicle.brand === "volkswagen") expect(quote.finalAvailable).toBe(true);
+      if (vehicle.brand === "volkswagen") expect(quote.finalAvailable).toBe(version.discount!.basisPoints !== null);
       else if (version.status === "PENDENTE_VALIDACAO") expect(quote.finalAvailable).toBe(false);
       for (const color of versionColors(vehicle, version).filter((c) => !c.blocked)) {
         expect(color.versionIds).toContain(version.id);

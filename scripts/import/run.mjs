@@ -12,7 +12,7 @@ function run(script) {
   if (result.status !== 0) process.exit(result.status ?? 1);
 }
 if (!process.argv.includes("--skip-extract")) run("extract_sources");
-function migrate() { run("import_catalog"); run("vehicle_images"); run("apply_paint_manifest"); run("integrate_package72"); run("validate_catalog"); }
+function migrate() { run("import_catalog"); run("vehicle_images"); run("apply_paint_manifest"); run("integrate_package72"); run("update_volkswagen_discounts"); run("update_volkswagen_public_prices"); run("validate_catalog"); }
 migrate();
 if (process.argv.includes("--verify-idempotence")) {
   const files = ["chevrolet", "volkswagen", "coverage"].map((f) => `src/data/generated/${f}.json`);

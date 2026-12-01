@@ -3,7 +3,7 @@ export type BrandId = (typeof brandIds)[number];
 export type Category = "Hatch" | "Sedã" | "SUV" | "Picape" | "7 lugares" | "Comercial";
 export type Transmission = "Automático" | "Manual" | "Não informado";
 export type ValidationStatus = "VALIDADO" | "PENDENTE_VALIDACAO" | "DADOS_INCOMPLETOS" | "HISTORICO" | "DESCONTINUADO";
-export interface SourceReference { file: string; page?: number; sheet?: string; cell?: string; effectiveDate?: string; lastVerifiedAt?: string; sha256?: string }
+export interface SourceReference { file: string; url?: string; page?: number; sheet?: string; cell?: string; effectiveDate?: string; lastVerifiedAt?: string; sha256?: string }
 export interface Brand {
   id: BrandId;
   name: string;
@@ -53,6 +53,8 @@ export interface VehicleVersion {
   id: string;
   name: string;
   priceCents: number | null;
+  priceReferenceMonth?: string;
+  priceSources?: SourceReference[];
   power: string;
   transmission: Transmission;
   features: string[];
@@ -74,11 +76,11 @@ export interface VehicleVersion {
 export interface DiscountRule {
   id: string;
   label: string;
-  basisPoints: number;
+  basisPoints: number | null;
   appliesTo: "vehicle" | "configured-total";
   source: "demo" | "commercial" | "aurora" | "volkswagen";
   status?: ValidationStatus;
-  faixa2BasisPoints?: number;
+  faixa2BasisPoints?: number | null;
   additionalBasisPoints?: number;
   referenceMonth?: string;
   validUntil?: string;

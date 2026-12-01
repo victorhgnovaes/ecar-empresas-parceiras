@@ -11,7 +11,7 @@ import { PartnerCta } from "@/components/layout/partner-cta";
 
 const faqs = [
   { question: "Quem pode consultar os veículos?", answer: "Qualquer pessoa pode explorar o catálogo e testar uma configuração, sem cadastro. O Emerson ECAR confirma as condições e a elegibilidade para sua empresa." },
-  { question: "Os preços e descontos são oficiais?", answer: "As referências vêm das fontes comerciais de outubro/2026. Consulte o Emerson ECAR para confirmar valores atualizados, condições e disponibilidade da configuração escolhida." },
+  { question: "Os preços e descontos são oficiais?", answer: "Os valores vêm das fontes comerciais, com a referência dos preços públicos e das condições indicada em cada versão. Consulte o Emerson ECAR para confirmar valores atualizados, condições e disponibilidade da configuração escolhida." },
   { question: "Como configurar meu veículo?", answer: "Abra um modelo e escolha versão, cor e opcionais. Os valores são atualizados a cada escolha. Imagens ilustrativas; o Emerson confirma os detalhes da configuração." },
   { question: "Como solicitar uma proposta?", answer: "Configure seu veículo e clique em Solicitar proposta ou Consultar Emerson ECAR. Seu WhatsApp abre com o resumo completo, pronto para conversar com o Emerson." },
   { question: "Como funciona o atendimento?", answer: "Fale diretamente com o Emerson ECAR pelo WhatsApp (11) 98926-6321. Ele ajuda você a escolher e confirma condições, disponibilidade e prazo." },

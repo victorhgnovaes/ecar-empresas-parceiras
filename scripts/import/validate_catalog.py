@@ -17,8 +17,10 @@ def main():
             ids.add(v['id']); count+=1
             if not v['colors']: errors.append('Missing paint '+v['id'])
             if v['priceCents'] is not None and (not isinstance(v['priceCents'],int) or v['priceCents']<0): errors.append('Bad price '+v['id'])
-            if not 0<=v['discount']['basisPoints']<=10000: errors.append('Bad percentage '+v['id'])
-            if v['discount']['status']=='VALIDADO' and v['priceStatus']!='VALIDADO': errors.append('Discount on unreconciled price '+v['id'])
+            rate=v['discount']['basisPoints']
+            if rate is not None and (not isinstance(rate,int) or not 0<=rate<=10000): errors.append('Bad percentage '+v['id'])
+            if rate is None and v['discount']['status']=='VALIDADO': errors.append('Validated discount without percentage '+v['id'])
+            if m['brand']!='volkswagen' and v['discount']['status']=='VALIDADO' and v['priceStatus']!='VALIDADO': errors.append('Discount on unreconciled price '+v['id'])
             if not v['sources']: errors.append('Missing provenance '+v['id'])
     image_rows=[]
     for a in assets:

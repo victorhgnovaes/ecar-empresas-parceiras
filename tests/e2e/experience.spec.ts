@@ -112,9 +112,9 @@ test("19 famílias e 102 seleções de versão, imagens, estados pendentes e 404
       await page.locator(`input[name="version"][value="${version.id}"]`).check();
       if (vehicle.brand === "volkswagen") {
         const quote = calculateQuote(vehicle, selectionForVersion(vehicle, version.id));
-        await expect(page.getByTestId("final-price")).toHaveText(formatMoney(quote.unitCents));
+        await expect(page.getByTestId("final-price")).toHaveText(quote.finalAvailable ? formatMoney(quote.unitCents) : "Consulte o Emerson ECAR");
         await expect(page.getByTestId("public-price")).toHaveText(formatMoney(quote.publicCents));
-        await expect(page.getByTestId("discount-price")).toHaveText(`− ${formatMoney(quote.discountCents)}`);
+        await expect(page.getByTestId("discount-price")).toHaveText(quote.finalAvailable ? `− ${formatMoney(quote.discountCents)}` : "Sob consulta");
       } else if (version.status === "PENDENTE_VALIDACAO") await expect(page.getByTestId("final-price")).toHaveText("Consulte o Emerson ECAR");
       await expect(page.locator(".commercial-heading")).toContainText(version.commercialCode!);
       await expect.poll(() => page.locator(".vehicle-preview img").evaluate((img) => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);

@@ -75,6 +75,7 @@ export function calculateQuote(vehicle: Vehicle, selection: VehicleSelection): Q
     basisPoints = rule.configurationRates?.[selection.factoryCode ?? ""] ?? null;
     if (basisPoints === null) pendingReasons.push("Selecione um código de fábrica com condição documentada");
   } else if (selection.billingState && rule.stateRates?.[selection.billingState] !== undefined) basisPoints = rule.stateRates[selection.billingState];
+  if (basisPoints === null && !rule.requiresConfiguration) pendingReasons.push("Condição comercial não disponível para esta versão");
   if (basisPoints !== null && (!Number.isInteger(basisPoints) || basisPoints < 0 || basisPoints > 10000)) throw new Error("Percentual de desconto inválido.");
   if (!["vehicle", "configured-total"].includes(rule.appliesTo)) throw new Error("Base de desconto inválida.");
   const optionsCents = options.reduce((total, item) => total + item.priceCents, 0);

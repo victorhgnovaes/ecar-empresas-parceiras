@@ -1,0 +1,2340 @@
+{
+  "referenceMonth": "2026-12",
+  "verifiedAt": "2026-12-01",
+  "source": "https://www.vw.com.br/pt/configurador.html",
+  "priceField": "vehicleConfiguration.configurationPrice.model[type=price,currency=BRL].price",
+  "records": [
+    {
+      "modelCode": "BF3PB5",
+      "modelYear": 2027,
+      "officialModelKey": "BF3PB5$MSNRS50",
+      "officialModelVersion": "1",
+      "priceCents": 11999000,
+      "configuredCents": 11999000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/t-cross-200-tsi1.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34510&trimName=Sense+200+TSI&modelKey=BF3PB5%24MSNRS50&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "26ed6d98f73ed1ad8087d309666f7635e56c3833640558df0d69182ed5211ec2",
+      "fetchedAt": "2026-12-01T22:59:37.185585+00:00",
+      "colors": [
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 0
+        },
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BF32B5",
+      "modelYear": 2027,
+      "officialModelKey": "BF32B5",
+      "officialModelVersion": "0",
+      "priceCents": 15289000,
+      "configuredCents": 15289000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/t-cross-200-tsi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34512&trimName=200+TSI&modelKey=BF32B5&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "308d485b9f68cd033bcab0020ac0ee992bcdf101df9ec2ed48119e7b72121195",
+      "fetchedAt": "2026-12-01T22:59:37.300392+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        },
+        {
+          "code": "5T5T",
+          "featureCode": "F14 5T5T",
+          "priceCents": 195000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BF33B5",
+      "modelYear": 2027,
+      "officialModelKey": "BF33B5",
+      "officialModelVersion": "0",
+      "priceCents": 17379000,
+      "configuredCents": 17379000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/t-cross-comfortline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34514&trimName=Comfortline+200+TSI&modelKey=BF33B5&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "cf06c7e45d330df060707e4ba7d7796eb09b5c1f2c05bd748e676d587ae4d954",
+      "fetchedAt": "2026-12-01T22:59:39.109034+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        },
+        {
+          "code": "5T5T",
+          "featureCode": "F14 5T5T",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PAQ",
+          "featureCode": "GPAQPAQ",
+          "priceCents": 357000
+        },
+        {
+          "code": "PA2",
+          "featureCode": "GPA2PA2",
+          "priceCents": 835000
+        }
+      ]
+    },
+    {
+      "modelCode": "BF34N3",
+      "modelYear": 2027,
+      "officialModelKey": "BF34N3",
+      "officialModelVersion": "0",
+      "priceCents": 18629000,
+      "configuredCents": 18629000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/t-cross-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34516&trimName=Highline+250+TSI&modelKey=BF34N3&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "61714ef112b0492fc8320b2b705c12b431c07b079b0ffbf9080838e9aec7bed8",
+      "fetchedAt": "2026-12-01T22:59:38.148953+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        },
+        {
+          "code": "5T5T",
+          "featureCode": "F14 5T5T",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        },
+        {
+          "code": "PA2",
+          "featureCode": "GPA2PA2",
+          "priceCents": 835000
+        }
+      ]
+    },
+    {
+      "modelCode": "BF3XN3",
+      "modelYear": 2027,
+      "officialModelKey": "BF3XN3",
+      "officialModelVersion": "0",
+      "priceCents": 19349000,
+      "configuredCents": 19459000,
+      "colorCents": 110000,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/T-Cross-Extreme-MY27.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34518&trimName=Extreme+250+TSI&modelKey=BF3XN3&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "652b9a092b2495f992f6515022822adfa578adcaa1e2be4e8d44be84d4cb5e7e",
+      "fetchedAt": "2026-12-01T22:59:40.242673+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0QA1",
+          "featureCode": "F14 0QA1",
+          "priceCents": 110000
+        },
+        {
+          "code": "2RA1",
+          "featureCode": "F14 2RA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "6UA1",
+          "featureCode": "F14 6UA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "3XA1",
+          "featureCode": "F14 3XA1",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "51A",
+          "featureCode": "MFBK51A",
+          "priceCents": 0
+        },
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        },
+        {
+          "code": "PA2",
+          "featureCode": "GPA2PA2",
+          "priceCents": 835000
+        }
+      ]
+    },
+    {
+      "modelCode": "BF34N3",
+      "modelYear": 2026,
+      "officialModelKey": "BF34N3",
+      "officialModelVersion": "2",
+      "priceCents": 18629000,
+      "configuredCents": 18629000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/t-cross-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34516&trimName=Highline+250+TSI&modelKey=BF34N3&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "f1440bd5f7931b35ad3692ae505fa4d0e4d7243c0634bec1082965dd6d4f0c78",
+      "fetchedAt": "2026-12-01T23:02:27.825242+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 110000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 195000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "5T5T",
+          "featureCode": "F14 5T5T",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        },
+        {
+          "code": "PA2",
+          "featureCode": "GPA2PA2",
+          "priceCents": 830000
+        }
+      ]
+    },
+    {
+      "modelCode": "BF3XN3",
+      "modelYear": 2026,
+      "officialModelKey": "BF3XN3",
+      "officialModelVersion": "2",
+      "priceCents": 19349000,
+      "configuredCents": 19459000,
+      "colorCents": 110000,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/t-cross--carline-/T-Cross-Extreme-MY27.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30322&salesgroupKey=34518&trimName=Extreme+250+TSI&modelKey=BF3XN3&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "689e8b68693d56c93b72cb1f62f248741bdf7a89312bdef5b268af2cd6a73832",
+      "fetchedAt": "2026-12-01T23:02:27.804751+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "0QA1",
+          "featureCode": "F14 0QA1",
+          "priceCents": 110000
+        },
+        {
+          "code": "2RA1",
+          "featureCode": "F14 2RA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "3XA1",
+          "featureCode": "F14 3XA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "6UA1",
+          "featureCode": "F14 6UA1",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        },
+        {
+          "code": "PA2",
+          "featureCode": "GPA2PA2",
+          "priceCents": 830000
+        }
+      ]
+    },
+    {
+      "modelCode": "R111Q4",
+      "modelYear": 2027,
+      "officialModelKey": "R111Q4",
+      "officialModelVersion": "0",
+      "priceCents": 9799000,
+      "configuredCents": 9799000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo-track/polo-track-1-0-mpi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30317&salesgroupKey=35577&trimName=Polo+Track&modelKey=R111Q4&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "c48fec5510f58f5fca0548bb2a8e8d55c42d058c609197267b3573bc7fa5d485",
+      "fetchedAt": "2026-12-01T22:59:40.765047+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "PH7",
+          "featureCode": "GPH7PH7",
+          "priceCents": 266000
+        }
+      ]
+    },
+    {
+      "modelCode": "R11AQ4",
+      "modelYear": 2027,
+      "officialModelKey": "R11AQ4$MSNRSZ6",
+      "officialModelVersion": "0",
+      "priceCents": 9799000,
+      "configuredCents": 9799000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo-track/polo-robust-1-0-mpi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30317&salesgroupKey=35581&trimName=Polo+Robust&modelKey=R11AQ4%24MSNRSZ6&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "53395979cdd5ead34836d975f90593ad7a68610ac7f1aa630a0458a51a9c6315",
+      "fetchedAt": "2026-12-01T22:59:40.042460+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "P7D",
+          "featureCode": "GP7DP7D",
+          "priceCents": 174000
+        }
+      ]
+    },
+    {
+      "modelCode": "BZ3SK3",
+      "modelYear": 2027,
+      "officialModelKey": "BZ3SK3",
+      "officialModelVersion": "0",
+      "priceCents": 11499000,
+      "configuredCents": 11499000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo/polo-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30318&salesgroupKey=35579&trimName=Sense&modelKey=BZ3SK3&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "e398512d5a2077f1db28be1e4a540183bdd66be79d4e81aef58fe90886c2d1a4",
+      "fetchedAt": "2026-12-01T22:59:40.866103+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 0
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ33K3",
+      "modelYear": 2027,
+      "officialModelKey": "BZ33K3",
+      "officialModelVersion": "0",
+      "priceCents": 13899000,
+      "configuredCents": 13899000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo/polo-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30318&salesgroupKey=35578&trimName=Highline&modelKey=BZ33K3&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "77b2f01460af392afc2ae6843122d4765beaa39d76a7490aaf447006f59cb03f",
+      "fetchedAt": "2026-12-01T22:59:41.094276+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 185000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "R111Q4",
+      "modelYear": 2026,
+      "officialModelKey": "R111Q4",
+      "officialModelVersion": "1",
+      "priceCents": 9669000,
+      "configuredCents": 9669000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo-track/polo-track-1-0-mpi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30317&salesgroupKey=35577&trimName=Polo+Track&modelKey=R111Q4&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "19a826851deeb50a4405f15b1cb8f2479350e08c279af68dc59a385a66953b5f",
+      "fetchedAt": "2026-12-01T23:02:27.673757+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "PH4",
+          "featureCode": "GPH4PH4",
+          "priceCents": 174000
+        }
+      ]
+    },
+    {
+      "modelCode": "BZ3SK3",
+      "modelYear": 2026,
+      "officialModelKey": "BZ3SK3",
+      "officialModelVersion": "1",
+      "priceCents": 11299000,
+      "configuredCents": 11299000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo/polo-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30318&salesgroupKey=35579&trimName=Sense&modelKey=BZ3SK3&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "f3505fe009c0968de1c57fe810bc3bfbcd4c043cdc4a946a2c76b618ce64370e",
+      "fetchedAt": "2026-12-01T23:02:27.149995+00:00",
+      "colors": [
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 0
+        },
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        }
+      ],
+      "options": [
+        {
+          "code": "PR5",
+          "featureCode": "GPR5PR5",
+          "priceCents": 179000
+        }
+      ]
+    },
+    {
+      "modelCode": "BZ33K3",
+      "modelYear": 2026,
+      "officialModelKey": "BZ33K3",
+      "officialModelVersion": "1",
+      "priceCents": 13869000,
+      "configuredCents": 13869000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/polo/polo-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30318&salesgroupKey=35578&trimName=Highline&modelKey=BZ33K3&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "7b698fd2dcfac2594560c60a99dbf3ba15071593fe8e9d36f8bbd4f6d1122371",
+      "fetchedAt": "2026-12-01T23:02:28.149744+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 185000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ4AK4",
+      "modelYear": 2027,
+      "officialModelKey": "BZ4AK4",
+      "officialModelVersion": "0",
+      "priceCents": 11669000,
+      "configuredCents": 11669000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/virtus-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35591&trimName=Sense&modelKey=BZ4AK4&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "2f980f61b2e77968ce3a7d4fcc1360b01488b6260d2085622b68294fb670d1db",
+      "fetchedAt": "2026-12-01T22:59:41.963041+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ42K3",
+      "modelYear": 2027,
+      "officialModelKey": "BZ42K3",
+      "officialModelVersion": "0",
+      "priceCents": 13569000,
+      "configuredCents": 13569000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-tsi-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35588&trimName=TSI&modelKey=BZ42K3&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "d86b87d2777081898cea021dce0f6541fc9a35512ec1b40667b36a1eef62e190",
+      "fetchedAt": "2026-12-01T22:59:41.728373+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ43BY",
+      "modelYear": 2027,
+      "officialModelKey": "BZ43BY",
+      "officialModelVersion": "0",
+      "priceCents": 15269000,
+      "configuredCents": 15269000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-comfortline-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35590&trimName=Comfortline&modelKey=BZ43BY&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "e23d71166ba2f7800eb29ce9125410de1634248d0a3a6e04a74b95f00d49d6ec",
+      "fetchedAt": "2026-12-01T22:59:42.444146+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ44BY",
+      "modelYear": 2027,
+      "officialModelKey": "BZ44BY",
+      "officialModelVersion": "0",
+      "priceCents": 16369000,
+      "configuredCents": 16369000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-highline-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35592&trimName=Highline&modelKey=BZ44BY&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "adbdfc0e6d90356d038ae4a7963f43e293ca5ec5dafd2629c159bf33ecd9ab65",
+      "fetchedAt": "2026-12-01T22:59:42.231261+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ47NY",
+      "modelYear": 2027,
+      "officialModelKey": "BZ47NY",
+      "officialModelVersion": "0",
+      "priceCents": 17669000,
+      "configuredCents": 17669000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-exclusive-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35593&trimName=Exclusive&modelKey=BZ47NY&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "f5f5cf55e463954ca4e03768de7636f46e8c665fcb8b404998b16b1eaa945466",
+      "fetchedAt": "2026-12-01T22:59:44.031322+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ4AK4",
+      "modelYear": 2026,
+      "officialModelKey": "BZ4AK4",
+      "officialModelVersion": "2",
+      "priceCents": 11439000,
+      "configuredCents": 11439000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/virtus-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35591&trimName=Sense&modelKey=BZ4AK4&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "b80aa5fed19f04f50326a1d563cf8e0ef1e2c30def402103d1cabca6ab1ab898",
+      "fetchedAt": "2026-12-01T23:02:30.108748+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ42K3",
+      "modelYear": 2026,
+      "officialModelKey": "BZ42K3",
+      "officialModelVersion": "1",
+      "priceCents": 13439000,
+      "configuredCents": 13439000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-tsi-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35588&trimName=TSI&modelKey=BZ42K3&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "1cec67804b301a0ceef5e3c006ffa12e71db65406b2f36248e240bdf8f0708f1",
+      "fetchedAt": "2026-12-01T23:02:29.257639+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ43BY",
+      "modelYear": 2026,
+      "officialModelKey": "BZ43BY",
+      "officialModelVersion": "2",
+      "priceCents": 15239000,
+      "configuredCents": 15239000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-comfortline-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35590&trimName=Comfortline&modelKey=BZ43BY&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "2431475caed35d32ccdc551da39eddf2399ecd00306229322f99c588c6ddd105",
+      "fetchedAt": "2026-12-01T23:02:29.539083+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ44BY",
+      "modelYear": 2026,
+      "officialModelKey": "BZ44BY",
+      "officialModelVersion": "3",
+      "priceCents": 16369000,
+      "configuredCents": 16369000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-highline-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35592&trimName=Highline&modelKey=BZ44BY&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "7a5378daa97ff49e99635bd2f63b7b3598e48d045b079acbb76083993371cbbc",
+      "fetchedAt": "2026-12-01T23:02:30.581648+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "BZ47NY",
+      "modelYear": 2026,
+      "officialModelKey": "BZ47NY",
+      "officialModelVersion": "2",
+      "priceCents": 17669000,
+      "configuredCents": 17669000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/virtus/novo-virtus-exclusive-at.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30319&salesgroupKey=35593&trimName=Exclusive&modelKey=BZ47NY&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "a5072bb4213a8da11fff2747176a9f2a3807028f066f6b2a3701e918a5872650",
+      "fetchedAt": "2026-12-01T23:02:30.956000+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "CH21BY",
+      "modelYear": 2027,
+      "officialModelKey": "CH21BY",
+      "officialModelVersion": "2",
+      "priceCents": 11999000,
+      "configuredCents": 11999000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35524&trimName=Sense+200+TSI&modelKey=CH21BY&modelYear=2027&modelVersion=2&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "d6e29a057683caedde4e87edb4984a6a6a4161b65444f9a47989781895c596da",
+      "fetchedAt": "2026-12-01T22:59:36.935191+00:00",
+      "colors": [
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "CH23BY",
+      "modelYear": 2027,
+      "officialModelKey": "CH23BY",
+      "officialModelVersion": "3",
+      "priceCents": 14829000,
+      "configuredCents": 14829000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-comfortline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35521&trimName=Comfortline+200+TSI&modelKey=CH23BY&modelYear=2027&modelVersion=3&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "5078bd7d4b9789209a9e5f4c8d008b640759352ba55223b15e95d7a41ad31ae9",
+      "fetchedAt": "2026-12-01T22:59:35.599631+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "D7D7",
+          "featureCode": "F14 D7D7",
+          "priceCents": 195000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 195000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "I8I8",
+          "featureCode": "F14 I8I8",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PH9",
+          "featureCode": "GPH9PH9",
+          "priceCents": 392000
+        }
+      ]
+    },
+    {
+      "modelCode": "CH24BY",
+      "modelYear": 2027,
+      "officialModelKey": "CH24BY",
+      "officialModelVersion": "2",
+      "priceCents": 15329000,
+      "configuredCents": 15329000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35522&trimName=Highline+200+TSI&modelKey=CH24BY&modelYear=2027&modelVersion=2&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "7e9091860deb1e94d65d2e1a9f46100c5c457572c4c707968112e32a1fa9399d",
+      "fetchedAt": "2026-12-01T22:59:36.076260+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "I8A1",
+          "featureCode": "F14 I8A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "B4A1",
+          "featureCode": "F14 B4A1",
+          "priceCents": 110000
+        },
+        {
+          "code": "C2A1",
+          "featureCode": "F14 C2A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "D7A1",
+          "featureCode": "F14 D7A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "C2C2",
+          "featureCode": "F14 C2C2",
+          "priceCents": 195000
+        },
+        {
+          "code": "D7D7",
+          "featureCode": "F14 D7D7",
+          "priceCents": 195000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 195000
+        },
+        {
+          "code": "I8I8",
+          "featureCode": "F14 I8I8",
+          "priceCents": 195000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PAR",
+          "featureCode": "GPARPAR",
+          "priceCents": 241000
+        },
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        }
+      ]
+    },
+    {
+      "modelCode": "CH29NY",
+      "modelYear": 2027,
+      "officialModelKey": "CH29NY",
+      "officialModelVersion": "1",
+      "priceCents": 19329000,
+      "configuredCents": 19439000,
+      "colorCents": 110000,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-gts.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35525&trimName=GTS+250+TSI&modelKey=CH29NY&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "a1edc8addf9b221a9c6dc2e9eac2a591af3b1eea83d87423ee988295b9e478a5",
+      "fetchedAt": "2026-12-01T22:59:37.440351+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4A1",
+          "featureCode": "F14 B4A1",
+          "priceCents": 110000
+        },
+        {
+          "code": "6KA1",
+          "featureCode": "F14 6KA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "C2A1",
+          "featureCode": "F14 C2A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "I8A1",
+          "featureCode": "F14 I8A1",
+          "priceCents": 195000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "CH21BY",
+      "modelYear": 2026,
+      "officialModelKey": "CH21BY",
+      "officialModelVersion": "2",
+      "priceCents": 11999000,
+      "configuredCents": 11999000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-sense.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35524&trimName=Sense+200+TSI&modelKey=CH21BY&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "efc4e10aa5ed558e058ac52cf92eedffab26563ae5d5305eb1998618ba40c1d2",
+      "fetchedAt": "2026-12-01T23:02:31.301428+00:00",
+      "colors": [
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "CH23BY",
+      "modelYear": 2026,
+      "officialModelKey": "CH23BY",
+      "officialModelVersion": "2",
+      "priceCents": 15689000,
+      "configuredCents": 15689000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-comfortline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35521&trimName=Comfortline+200+TSI&modelKey=CH23BY&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "98034e82154095a52aa69389f95a70139d76a43357dbf3b8b61132f6051c9e63",
+      "fetchedAt": "2026-12-01T23:02:31.045900+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 90000
+        },
+        {
+          "code": "D7D7",
+          "featureCode": "F14 D7D7",
+          "priceCents": 175000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 175000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 175000
+        },
+        {
+          "code": "I8I8",
+          "featureCode": "F14 I8I8",
+          "priceCents": 175000
+        }
+      ],
+      "options": [
+        {
+          "code": "PHI",
+          "featureCode": "GPHIPHI",
+          "priceCents": 174000
+        },
+        {
+          "code": "PRB",
+          "featureCode": "GPRBPRB",
+          "priceCents": 218000
+        }
+      ]
+    },
+    {
+      "modelCode": "CH24BY",
+      "modelYear": 2026,
+      "officialModelKey": "CH24BY",
+      "officialModelVersion": "2",
+      "priceCents": 17219000,
+      "configuredCents": 17219000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35522&trimName=Highline+200+TSI&modelKey=CH24BY&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "a3037ddfd86dcc4d08db6f31ef65b722b798ff3cef253da14803c25ee25a1f75",
+      "fetchedAt": "2026-12-01T23:02:34.060700+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4A1",
+          "featureCode": "F14 B4A1",
+          "priceCents": 90000
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 90000
+        },
+        {
+          "code": "C2A1",
+          "featureCode": "F14 C2A1",
+          "priceCents": 175000
+        },
+        {
+          "code": "D7A1",
+          "featureCode": "F14 D7A1",
+          "priceCents": 175000
+        },
+        {
+          "code": "I8A1",
+          "featureCode": "F14 I8A1",
+          "priceCents": 175000
+        },
+        {
+          "code": "C2C2",
+          "featureCode": "F14 C2C2",
+          "priceCents": 175000
+        },
+        {
+          "code": "D7D7",
+          "featureCode": "F14 D7D7",
+          "priceCents": 175000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 175000
+        },
+        {
+          "code": "6K6K",
+          "featureCode": "F14 6K6K",
+          "priceCents": 175000
+        },
+        {
+          "code": "I8I8",
+          "featureCode": "F14 I8I8",
+          "priceCents": 175000
+        }
+      ],
+      "options": [
+        {
+          "code": "PAR",
+          "featureCode": "GPARPAR",
+          "priceCents": 241000
+        },
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 449000
+        }
+      ]
+    },
+    {
+      "modelCode": "CH29NY",
+      "modelYear": 2026,
+      "officialModelKey": "CH29NY",
+      "officialModelVersion": "2",
+      "priceCents": 18969000,
+      "configuredCents": 19059000,
+      "colorCents": 90000,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/nivus/nivus-gts.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30324&salesgroupKey=35525&trimName=GTS+250+TSI&modelKey=CH29NY&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "c86446a5a83d3fa672a55e0abbbd27c47b01e25bcf80bcf3d52316b483236171",
+      "fetchedAt": "2026-12-01T23:02:33.011599+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4A1",
+          "featureCode": "F14 B4A1",
+          "priceCents": 90000
+        },
+        {
+          "code": "6KA1",
+          "featureCode": "F14 6KA1",
+          "priceCents": 175000
+        },
+        {
+          "code": "C2A1",
+          "featureCode": "F14 C2A1",
+          "priceCents": 175000
+        },
+        {
+          "code": "I8A1",
+          "featureCode": "F14 I8A1",
+          "priceCents": 175000
+        }
+      ],
+      "options": [
+        {
+          "code": "PRG",
+          "featureCode": "GPRGPRG",
+          "priceCents": 232000
+        }
+      ]
+    },
+    {
+      "modelCode": "DF12Q4",
+      "modelYear": 2027,
+      "officialModelKey": "DF12Q4",
+      "officialModelVersion": "0",
+      "priceCents": 10849000,
+      "configuredCents": 10849000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tera/tera-mpi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30325&salesgroupKey=31600&trimName=Tera+1.0+MPI&modelKey=DF12Q4&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "ef13ac5317ac574f7cc6360df9ff70ef031438a5ef7f5b115f1516cbfbb4eae2",
+      "fetchedAt": "2026-12-01T22:59:35.108705+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "L0L0",
+          "featureCode": "F14 L0L0",
+          "priceCents": 195000
+        },
+        {
+          "code": "L4L4",
+          "featureCode": "F14 L4L4",
+          "priceCents": 195000
+        },
+        {
+          "code": "R4R4",
+          "featureCode": "F14 R4R4",
+          "priceCents": 195000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "DF13K4",
+      "modelYear": 2027,
+      "officialModelKey": "DF13K4",
+      "officialModelVersion": "0",
+      "priceCents": 12429000,
+      "configuredCents": 12429000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tera/tera-tsi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30325&salesgroupKey=31601&trimName=Tera+170+TSI&modelKey=DF13K4&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "5f22e3c075843a966b776abe86ee93b0723edd48bcff3fe10fb6685ceb462d6d",
+      "fetchedAt": "2026-12-01T22:59:34.067402+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "L0L0",
+          "featureCode": "F14 L0L0",
+          "priceCents": 195000
+        },
+        {
+          "code": "L4L4",
+          "featureCode": "F14 L4L4",
+          "priceCents": 195000
+        },
+        {
+          "code": "R4R4",
+          "featureCode": "F14 R4R4",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PHI",
+          "featureCode": "GPHIPHI",
+          "priceCents": 174000
+        },
+        {
+          "code": "PR6",
+          "featureCode": "GPR6PR6",
+          "priceCents": 193000
+        }
+      ]
+    },
+    {
+      "modelCode": "DF13B5",
+      "modelYear": 2027,
+      "officialModelKey": "DF13B5",
+      "officialModelVersion": "1",
+      "priceCents": 13479000,
+      "configuredCents": 13479000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tera/tera-comfortline-tsi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30325&salesgroupKey=31602&trimName=Tera+Comfort&modelKey=DF13B5&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "0d25219338948eee8af1e1d00e5b07a277be30a66f3c3f494aee1c65a7eb51b2",
+      "fetchedAt": "2026-12-01T22:59:34.310433+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "L0L0",
+          "featureCode": "F14 L0L0",
+          "priceCents": 195000
+        },
+        {
+          "code": "L4L4",
+          "featureCode": "F14 L4L4",
+          "priceCents": 195000
+        },
+        {
+          "code": "R4R4",
+          "featureCode": "F14 R4R4",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PFC",
+          "featureCode": "GPFCPFC",
+          "priceCents": 149000
+        }
+      ]
+    },
+    {
+      "modelCode": "DF14B5",
+      "modelYear": 2027,
+      "officialModelKey": "DF14B5",
+      "officialModelVersion": "0",
+      "priceCents": 14719000,
+      "configuredCents": 14719000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tera/tera-highline-tsi.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30325&salesgroupKey=31603&trimName=Tera+High&modelKey=DF14B5&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "661ca82477029beda69eeba1479a44b6896406ec36daaa4a6e1020b040c069d6",
+      "fetchedAt": "2026-12-01T22:59:36.313066+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4A1",
+          "featureCode": "F14 B4A1",
+          "priceCents": 110000
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 110000
+        },
+        {
+          "code": "L0A1",
+          "featureCode": "F14 L0A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "L4A1",
+          "featureCode": "F14 L4A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "R4A1",
+          "featureCode": "F14 R4A1",
+          "priceCents": 195000
+        },
+        {
+          "code": "2RA1",
+          "featureCode": "F14 2RA1",
+          "priceCents": 195000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 195000
+        },
+        {
+          "code": "R4R4",
+          "featureCode": "F14 R4R4",
+          "priceCents": 195000
+        },
+        {
+          "code": "L4L4",
+          "featureCode": "F14 L4L4",
+          "priceCents": 195000
+        },
+        {
+          "code": "L0L0",
+          "featureCode": "F14 L0L0",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PAH",
+          "featureCode": "GPAHPAH",
+          "priceCents": 244000
+        },
+        {
+          "code": "PFS",
+          "featureCode": "GPFSPFS",
+          "priceCents": 302000
+        }
+      ]
+    },
+    {
+      "modelCode": "CL23LZ",
+      "modelYear": 2026,
+      "officialModelKey": "CL23LZ",
+      "officialModelVersion": "1",
+      "priceCents": 19999000,
+      "configuredCents": 19999000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/taos/taos-comfortline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30323&salesgroupKey=35531&trimName=Comfortline+250+TSI&modelKey=CL23LZ&modelYear=2026&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "ba38f5ca0b9bcfcf11d84ceeeda42f05c5f4a0e734f74cac4f73635ce2ea431b",
+      "fetchedAt": "2026-12-01T23:02:33.253263+00:00",
+      "colors": [
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 220000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 220000
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 220000
+        },
+        {
+          "code": "U1U1",
+          "featureCode": "F14 U1U1",
+          "priceCents": 220000
+        },
+        {
+          "code": "9728",
+          "featureCode": "F14 9728",
+          "priceCents": 220000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "CL24LZ",
+      "modelYear": 2026,
+      "officialModelKey": "CL24LZ",
+      "officialModelVersion": "2",
+      "priceCents": 21449000,
+      "configuredCents": 21449000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/taos/taos-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30323&salesgroupKey=35535&trimName=Highline+250+TSI&modelKey=CL24LZ&modelYear=2026&modelVersion=2&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "9f717a765198906ed6e76fc10b882f35d0294b56c88a748341a7db6980372335",
+      "fetchedAt": "2026-12-01T23:02:33.515365+00:00",
+      "colors": [
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q2T",
+          "featureCode": "F14 0Q2T",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2T",
+          "featureCode": "F14 2R2T",
+          "priceCents": 220000
+        },
+        {
+          "code": "9711",
+          "featureCode": "F14 9711",
+          "priceCents": 220000
+        },
+        {
+          "code": "K22T",
+          "featureCode": "F14 K22T",
+          "priceCents": 220000
+        },
+        {
+          "code": "U12T",
+          "featureCode": "F14 U12T",
+          "priceCents": 220000
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 220000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 220000
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 220000
+        },
+        {
+          "code": "U1U1",
+          "featureCode": "F14 U1U1",
+          "priceCents": 220000
+        },
+        {
+          "code": "9728",
+          "featureCode": "F14 9728",
+          "priceCents": 220000
+        }
+      ],
+      "options": [
+        {
+          "code": "PSR",
+          "featureCode": "GPSRPSR",
+          "priceCents": 177000
+        },
+        {
+          "code": "P01",
+          "featureCode": "GP01P01",
+          "priceCents": 726000
+        }
+      ]
+    },
+    {
+      "modelCode": "RM14QJ",
+      "modelYear": 2027,
+      "officialModelKey": "RM14QJ",
+      "officialModelVersion": "3",
+      "priceCents": 30959000,
+      "configuredCents": 30959000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tiguan/r-line.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30339&salesgroupKey=32554&trimName=R-Line+350+TSI&modelKey=RM14QJ&modelYear=2027&modelVersion=3&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "ff17247cda67dce5bb71add6bfeb58f3cdf3fbc19e9d1aea5fd27789ed4b4917",
+      "fetchedAt": "2026-12-01T22:59:34.082430+00:00",
+      "colors": [
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 0
+        },
+        {
+          "code": "U1U1",
+          "featureCode": "F14 U1U1",
+          "priceCents": 0
+        },
+        {
+          "code": "0R0R",
+          "featureCode": "F14 0R0R",
+          "priceCents": 0
+        },
+        {
+          "code": "6U2T",
+          "featureCode": "F14 6U2T",
+          "priceCents": 397000
+        },
+        {
+          "code": "U12T",
+          "featureCode": "F14 U12T",
+          "priceCents": 397000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "RM14QJ",
+      "modelYear": 2026,
+      "officialModelKey": "RM14QJ",
+      "officialModelVersion": "4",
+      "priceCents": 29999000,
+      "configuredCents": 29999000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/tiguan/r-line.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30339&salesgroupKey=32554&trimName=R-Line+350+TSI&modelKey=RM14QJ&modelYear=2026&modelVersion=4&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "88aae5e9bc383078a0220c64a56cc3bfa9c3e0a4d4dea7a7479a3e9a145715bd",
+      "fetchedAt": "2026-12-01T23:02:35.609417+00:00",
+      "colors": [
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 0
+        },
+        {
+          "code": "2R2R",
+          "featureCode": "F14 2R2R",
+          "priceCents": 0
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 0
+        },
+        {
+          "code": "U1U1",
+          "featureCode": "F14 U1U1",
+          "priceCents": 0
+        },
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        },
+        {
+          "code": "U12T",
+          "featureCode": "F14 U12T",
+          "priceCents": 397000
+        },
+        {
+          "code": "6U2T",
+          "featureCode": "F14 6U2T",
+          "priceCents": 397000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "5URNY4",
+      "modelYear": 2027,
+      "officialModelKey": "5URNY4",
+      "officialModelVersion": "0",
+      "priceCents": 11149000,
+      "configuredCents": 11149000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/saveiro/saveiro-etanol.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30345&salesgroupKey=35583&trimName=Robust+CS+100%25+Etanol&modelKey=5URNY4&modelYear=2027&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "777caa3e73e8836c4dfde5505a691a90aff1bcb7e0b3f644619df8a608fb9f1d",
+      "fetchedAt": "2026-12-01T22:59:44.001758+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": []
+    },
+    {
+      "modelCode": "5URNU4",
+      "modelYear": 2027,
+      "officialModelKey": "5URNU4",
+      "officialModelVersion": "1",
+      "priceCents": 11569000,
+      "configuredCents": 11569000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/saveiro/saveiro-robust-cs.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30345&salesgroupKey=35571&trimName=Robust+CS&modelKey=5URNU4&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "a9c3d905811eaee5db839a70f297ed32e42ea3dc4a198b1bca0f309b063ce954",
+      "fetchedAt": "2026-12-01T22:59:44.599827+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "6EA",
+          "featureCode": "MZKS6EA",
+          "priceCents": 0
+        }
+      ]
+    },
+    {
+      "modelCode": "5URTU4",
+      "modelYear": 2027,
+      "officialModelKey": "5URTU4",
+      "officialModelVersion": "1",
+      "priceCents": 12369000,
+      "configuredCents": 12369000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/saveiro/trendline-cs.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30345&salesgroupKey=35573&trimName=Trendline+CS&modelKey=5URTU4&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "f2371fa74b54a37b1203e0c9265b83c1128609a7c1e35be2e1bac541c3e02f3f",
+      "fetchedAt": "2026-12-01T22:59:45.428089+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "3X3X",
+          "featureCode": "F14 3X3X",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "PHU",
+          "featureCode": "GPHUPHU",
+          "priceCents": 425000
+        },
+        {
+          "code": "PTF",
+          "featureCode": "GPTFPTF",
+          "priceCents": 645000
+        }
+      ]
+    },
+    {
+      "modelCode": "5UKNU4",
+      "modelYear": 2027,
+      "officialModelKey": "5UKNU4",
+      "officialModelVersion": "1",
+      "priceCents": 13289000,
+      "configuredCents": 13289000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/saveiro/robust-cd.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30345&salesgroupKey=35569&trimName=Robust+CD&modelKey=5UKNU4&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "23e48d23db6713772840177da1edfee24e1d6853a30d365ebcc046770ccc7138",
+      "fetchedAt": "2026-12-01T22:59:45.067372+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "6EA",
+          "featureCode": "MZKS6EA",
+          "priceCents": 0
+        }
+      ]
+    },
+    {
+      "modelCode": "5UK8U4",
+      "modelYear": 2027,
+      "officialModelKey": "5UK8U4",
+      "officialModelVersion": "1",
+      "priceCents": 13789000,
+      "configuredCents": 13789000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/saveiro/saveiro-extreme.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30345&salesgroupKey=35575&trimName=Extreme+CD&modelKey=5UK8U4&modelYear=2027&modelVersion=1&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "a00ceedca9d275a6ac27cfeaab65fca0d114a09ba0cc1e4a1ce92163d2639667",
+      "fetchedAt": "2026-12-01T22:59:45.967515+00:00",
+      "colors": [
+        {
+          "code": "A1A1",
+          "featureCode": "F14 A1A1",
+          "priceCents": 0
+        },
+        {
+          "code": "B4B4",
+          "featureCode": "F14 B4B4",
+          "priceCents": 0
+        },
+        {
+          "code": "C2C2",
+          "featureCode": "F14 C2C2",
+          "priceCents": 185000
+        },
+        {
+          "code": "3X3X",
+          "featureCode": "F14 3X3X",
+          "priceCents": 185000
+        },
+        {
+          "code": "7Z7Z",
+          "featureCode": "F14 7Z7Z",
+          "priceCents": 185000
+        }
+      ],
+      "options": [
+        {
+          "code": "0KA",
+          "featureCode": "MKAE0KA",
+          "priceCents": 0
+        },
+        {
+          "code": "PTA",
+          "featureCode": "GPTAPTA",
+          "priceCents": 260000
+        }
+      ]
+    },
+    {
+      "modelCode": "AGDC8A",
+      "modelYear": 2026,
+      "officialModelKey": "AGDC8A$GYI3YI3",
+      "officialModelVersion": "0",
+      "priceCents": 37689000,
+      "configuredCents": 37689000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/amarok/v6-highline.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30348&salesgroupKey=38586&trimName=V6+Highline&modelKey=AGDC8A%24GYI3YI3&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "6a08ac83ad95ce0b3f56a549ddaa070a3df59e0f471d4002cc45238fb94f9e9a",
+      "fetchedAt": "2026-12-01T22:59:46.309220+00:00",
+      "colors": [
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        },
+        {
+          "code": "C2C2",
+          "featureCode": "F14 C2C2",
+          "priceCents": 195000
+        },
+        {
+          "code": "3X3X",
+          "featureCode": "F14 3X3X",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        },
+        {
+          "code": "X3X3",
+          "featureCode": "F14 X3X3",
+          "priceCents": 195000
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "YI3",
+          "featureCode": "GYI3YI3",
+          "priceCents": 0,
+          "includedInModel": true
+        },
+        {
+          "code": "YI1",
+          "featureCode": "GYI1YI1",
+          "priceCents": 444000
+        }
+      ]
+    },
+    {
+      "modelCode": "AGDD8A",
+      "modelYear": 2026,
+      "officialModelKey": "AGDD8A$GYI3YI3",
+      "officialModelVersion": "0",
+      "priceCents": 39989000,
+      "configuredCents": 39989000,
+      "colorCents": 0,
+      "equipmentCents": 0,
+      "url": "https://www.vw.com.br/pt/configurador.html/__app/amarok/v6-extreme.app",
+      "apiUrl": "https://oneapi.volkswagen.com/vcso/configStart?tenant=ihdcc-vw-br-pt&carlineKey=30348&salesgroupKey=38596&trimName=V6+Extreme&modelKey=AGDD8A%24GYI3YI3&modelYear=2026&modelVersion=0&fetchPrices=true&fetchInvisible=true&fetchWltp=true&fetchFeatureCategoriesAndFamilies=true&fetchMediaForConfiguration=true&fetchMediaForFeatures=true&addErrorMps=false",
+      "sha256": "762adefd2877bf5ce8e86d604f4919173d1e88179c33d5ef437b73b8979edb11",
+      "fetchedAt": "2026-12-01T22:59:46.107288+00:00",
+      "colors": [
+        {
+          "code": "0Q0Q",
+          "featureCode": "F14 0Q0Q",
+          "priceCents": 0
+        },
+        {
+          "code": "C2C2",
+          "featureCode": "F14 C2C2",
+          "priceCents": 195000
+        },
+        {
+          "code": "3X3X",
+          "featureCode": "F14 3X3X",
+          "priceCents": 195000
+        },
+        {
+          "code": "K2K2",
+          "featureCode": "F14 K2K2",
+          "priceCents": 195000
+        },
+        {
+          "code": "X3X3",
+          "featureCode": "F14 X3X3",
+          "priceCents": 195000
+        },
+        {
+          "code": "2T2T",
+          "featureCode": "F14 2T2T",
+          "priceCents": 195000
+        }
+      ],
+      "options": [
+        {
+          "code": "PHB",
+          "featureCode": "GPHBPHB",
+          "priceCents": 0
+        },
+        {
+          "code": "PHF",
+          "featureCode": "GPHFPHF",
+          "priceCents": 165000
+        },
+        {
+          "code": "YI2",
+          "featureCode": "GYI2YI2",
+          "priceCents": 176000
+        },
+        {
+          "code": "YI3",
+          "featureCode": "GYI3YI3",
+          "priceCents": 0,
+          "includedInModel": true
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    {
+      "modelCode": "BF3PB3",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "BF32B3",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "BF33B3",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "R11AQ4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "BZ32K4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "BZ42K4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "DF12Q4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "DF13K4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "DF13K3",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "DF14K3",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "BU59VZ",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "5URNU4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "5URTU4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "5UKNU4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    },
+    {
+      "modelCode": "5UK8U4",
+      "modelYear": 2026,
+      "reason": "Ano/modelcode não disponível na consulta oficial de 01/12/2026; preço e fonte anteriores preservados."
+    }
+  ]
+}

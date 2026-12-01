@@ -14,25 +14,26 @@ const robust = polo.versions.find((v) => v.commercialCode === "R11AQ4-2" && v.mo
 beforeEach(() => { vi.useFakeTimers({ toFake: ["Date"] }); vi.setSystemTime(new Date("2026-10-30T12:00:00Z")); });
 afterEach(() => vi.useRealTimers());
 describe("Regras comerciais conciliadas", () => {
-  it("após outubro mantém o desconto Volkswagen cadastrado", () => {
+  it("mantém o desconto Volkswagen cadastrado após a vigência", () => {
     vi.setSystemTime(new Date("2026-11-02T12:00:00Z"));
     const selection = selectionForVersion(polo, robust.id);
     const quote = calculateQuote(polo, selection);
-    expect(quote).toMatchObject({ finalAvailable: true, basisPoints: 1400, discountCents: 1371860, unitCents: 8427140, pendingReasons: [] });
+    expect(quote).toMatchObject({ finalAvailable: true, basisPoints: 1500, discountCents: 1469850, unitCents: 8329150, pendingReasons: [] });
     expect(configurationSummary(polo, selection)).toContain("Valor final por unidade");
-    expect(configurationSummary(polo, selection)).toContain("Desconto: 14%");
+    expect(configurationSummary(polo, selection)).toContain("Desconto: 15%");
   });
-  it("libera as 62 versões Volkswagen mesmo com data vencida e pendências nas fontes", () => {
+  it("mantém as condições Volkswagen cadastradas, distinguindo indisponibilidade explícita de revisão", () => {
     vi.setSystemTime(new Date("2030-11-02T12:00:00Z"));
     for (const vehicle of vehicles.filter((v) => v.brand === "volkswagen")) {
       expect(startingPrice(vehicle)).toBeGreaterThan(0);
       for (const version of vehicle.versions) {
         const selection = selectionForVersion(vehicle, version.id);
         const quote = calculateQuote(vehicle, selection);
-        expect(quote).toMatchObject({ finalAvailable: true, basisPoints: version.discount!.basisPoints, pendingReasons: [] });
+        expect(quote.finalAvailable).toBe(version.discount!.basisPoints !== null);
+        expect(quote.basisPoints).toBe(version.discount!.basisPoints);
         expect(hasPublicPrice(vehicle, version)).toBe(true);
         expect(configurationSummary(vehicle, selection)).toContain("Preço público configurado:");
-        expect(configurationSummary(vehicle, selection)).toContain("Valor final por unidade:");
+        expect(configurationSummary(vehicle, selection).includes("Valor final por unidade:")).toBe(quote.finalAvailable);
       }
     }
   });
@@ -50,12 +51,12 @@ describe("Regras comerciais conciliadas", () => {
     const tracker = vehicles.find((v) => v.brand === "chevrolet" && v.slug === "tracker")!;
     expect(tracker.versions.every((v) => v.transmission === "Automático")).toBe(true);
   });
-  it("reproduz Polo Robust MY27: 100.830,00 − 14% = 86.713,80", () => {
+  it("reproduz Polo Robust MY27: 100.830,00 − 15% = 85.705,50", () => {
     const color = robust.colors!.find((c) => c.priceCents === 110000)!;
     const option = robust.options!.find((o) => o.code === "P7D")!;
     const q = calculateQuote(polo, { ...selectionForVersion(polo, robust.id), colorId: color.id, optionIds: [option.id] });
-    expect(q).toMatchObject({ publicCents: 10083000, discountCents: 1411620, unitCents: 8671380, finalAvailable: true, basisPoints: 1400 });
-    expect(robust.discount?.faixa2BasisPoints).toBe(1100);
+    expect(q).toMatchObject({ publicCents: 10083000, discountCents: 1512450, unitCents: 8570550, finalAvailable: true, basisPoints: 1500 });
+    expect(robust.discount?.faixa2BasisPoints).toBe(1200);
   });
   it("separa os mesmos códigos entre MY26 e MY27 e muda equipamentos por versão", () => {
     const old = polo.versions.find((v) => v.commercialCode === "R11AQ4-1")!;
@@ -116,7 +117,7 @@ describe("Regras comerciais conciliadas", () => {
     const cover = high.options!.find((o) => o.code === "YI1")!;
     expect(initial.optionIds).toContain(protector.id);
     expect(() => calculateQuote(amarok, { ...initial, optionIds: [cover.id] })).toThrow("obrigatório");
-    expect(calculateQuote(amarok, { ...initial, optionIds: [...initial.optionIds, cover.id] }).optionsCents).toBe(698000);
+    expect(calculateQuote(amarok, { ...initial, optionIds: [...initial.optionIds, cover.id] }).optionsCents).toBe(444000);
     const extreme = amarok.versions.find((v) => v.commercialCode?.startsWith("AGDD"))!;
     const hero = extreme.options!.find((o) => o.code === "PHB")!;
     const white = extreme.colors!.find((c) => c.code === "0Q0Q")!;

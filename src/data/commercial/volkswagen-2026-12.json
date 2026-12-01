@@ -1,0 +1,190 @@
+{
+  "modelYear": 2027,
+  "referenceMonth": "2026-12",
+  "validFrom": "2026-12-01",
+  "validUntil": "2026-12-31",
+  "additionalBasisPoints": 300,
+  "source": {
+    "file": "MY'27 dez'26.xlsx",
+    "sheet": "MY 2027",
+    "sha256": "3f7b16eba42bd9907609d798ce06338b2197bbf94055b3fbd98b9aa84a533002",
+    "effectiveDate": "2026-12-01",
+    "lastVerifiedAt": "2026-12-01"
+  },
+  "records": [
+    {
+      "modelCode": "5URNU4",
+      "name": "Saveiro Robust CS",
+      "faixa2BasisPoints": 2600,
+      "cell": "H12"
+    },
+    {
+      "modelCode": "5URNY4",
+      "name": "Saveiro Robust Etanol CS",
+      "faixa2BasisPoints": 2600,
+      "cell": "H13"
+    },
+    {
+      "modelCode": "5URTU4",
+      "name": "Saveiro Trendline",
+      "faixa2BasisPoints": 1900,
+      "cell": "H14"
+    },
+    {
+      "modelCode": "5UKNU4",
+      "name": "Saveiro Robust CD",
+      "faixa2BasisPoints": 2100,
+      "cell": "H15"
+    },
+    {
+      "modelCode": "5UK8U4",
+      "name": "Saveiro Extreme",
+      "faixa2BasisPoints": 1500,
+      "cell": "H16"
+    },
+    {
+      "modelCode": "R111Q4",
+      "name": "Polo Track",
+      "faixa2BasisPoints": 1200,
+      "cell": "H17"
+    },
+    {
+      "modelCode": "R11AQ4",
+      "name": "Polo Robust",
+      "faixa2BasisPoints": 1200,
+      "cell": "H18"
+    },
+    {
+      "modelCode": "BZ3SK3",
+      "name": "Polo Sense 170 TSI",
+      "faixa2BasisPoints": 1100,
+      "cell": "H19"
+    },
+    {
+      "modelCode": "BZ33K3",
+      "name": "Polo Highline 170 TSI",
+      "faixa2BasisPoints": 1100,
+      "cell": "H20"
+    },
+    {
+      "modelCode": "BZ4AK4",
+      "name": "Virtus Sense 170 TSI MT",
+      "faixa2BasisPoints": 1200,
+      "cell": "H21"
+    },
+    {
+      "modelCode": "BZ42K3",
+      "name": "Virtus 170 TSI AT",
+      "faixa2BasisPoints": 1200,
+      "cell": "H22"
+    },
+    {
+      "modelCode": "BZ43BY",
+      "name": "Virtus Comfort 200 TSI",
+      "faixa2BasisPoints": 1300,
+      "cell": "H23"
+    },
+    {
+      "modelCode": "BZ44BY",
+      "name": "Virtus High 200 TSI",
+      "faixa2BasisPoints": 1300,
+      "cell": "H24"
+    },
+    {
+      "modelCode": "BZ47NY",
+      "name": "Virtus Exclusive 250 TSI",
+      "faixa2BasisPoints": 1300,
+      "cell": "H25"
+    },
+    {
+      "modelCode": "DF12Q4",
+      "name": "Tera MPI",
+      "faixa2BasisPoints": 900,
+      "cell": "H26"
+    },
+    {
+      "modelCode": "DF13K4",
+      "name": "Tera 170 TSI MT",
+      "faixa2BasisPoints": 900,
+      "cell": "H27"
+    },
+    {
+      "modelCode": "DF13B5",
+      "name": "Tera Comfortline 170 TSI",
+      "faixa2BasisPoints": 900,
+      "cell": "H28"
+    },
+    {
+      "modelCode": "DF14B5",
+      "name": "Tera Highline 170 TSI",
+      "faixa2BasisPoints": 900,
+      "cell": "H29"
+    },
+    {
+      "modelCode": "CH23BY",
+      "name": "Nivus Comfortline",
+      "faixa2BasisPoints": 1300,
+      "cell": "H30"
+    },
+    {
+      "modelCode": "CH24BY",
+      "name": "Nivus Highline",
+      "faixa2BasisPoints": 1300,
+      "cell": "H31"
+    },
+    {
+      "modelCode": "CH29NY",
+      "name": "Nivus GTS",
+      "faixa2BasisPoints": 1300,
+      "cell": "H32"
+    },
+    {
+      "modelCode": "BF3PB5",
+      "name": "T-Cross Sense 200 TSI",
+      "faixa2BasisPoints": null,
+      "cell": "H33"
+    },
+    {
+      "modelCode": "BF32B5",
+      "name": "T-Cross 200 TSI",
+      "faixa2BasisPoints": 1100,
+      "cell": "H34"
+    },
+    {
+      "modelCode": "BF33B5",
+      "name": "T-Cross Comfortline 200 TSI",
+      "faixa2BasisPoints": 1200,
+      "cell": "H35"
+    },
+    {
+      "modelCode": "BF34N3",
+      "name": "T-Cross Highline 250 TSI",
+      "faixa2BasisPoints": 1000,
+      "cell": "H36"
+    },
+    {
+      "modelCode": "BF3XN3",
+      "name": "T-Cross Extreme 250 TSI",
+      "faixa2BasisPoints": 1000,
+      "cell": "H37"
+    },
+    {
+      "modelCode": "CL23LZ",
+      "name": "Taos Comfortline",
+      "faixa2BasisPoints": 900,
+      "cell": "H39"
+    },
+    {
+      "modelCode": "CL24LZ",
+      "name": "Taos Highline",
+      "faixa2BasisPoints": 800,
+      "cell": "H40"
+    },
+    {
+      "modelCode": "RM14QJ",
+      "name": "Tiguan",
+      "faixa2BasisPoints": 400,
+      "cell": "H41"
+    }
+  ]
+}
